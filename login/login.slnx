@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../cllogin/clLogin.csproj" />
+  <Project Path="loginfrm.csproj" />
+</Solution>

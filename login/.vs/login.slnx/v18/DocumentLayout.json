@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Socrates\\Documents\\NetCore IEDEP\\Compon\\login\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3548491E-3B14-468E-9FBD-7E8B3CA24F1C}|..\\cllogin\\cllogin.csproj|c:\\users\\socrates\\documents\\netcore iedep\\compon\\cllogin\\iedeplogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5D5F622-A0A8-484F-8A23-49DD74489AA0}|loginfrm.csproj|c:\\users\\socrates\\documents\\netcore iedep\\compon\\login\\frmprueba.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5D5F622-A0A8-484F-8A23-49DD74489AA0}|loginfrm.csproj|solutionrelative:frmprueba.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5D5F622-A0A8-484F-8A23-49DD74489AA0}|loginfrm.csproj|c:\\users\\socrates\\documents\\netcore iedep\\compon\\login\\frmprueba.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E5D5F622-A0A8-484F-8A23-49DD74489AA0}|loginfrm.csproj|solutionrelative:frmprueba.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3548491E-3B14-468E-9FBD-7E8B3CA24F1C}|..\\cllogin\\cllogin.csproj|c:\\users\\socrates\\documents\\netcore iedep\\compon\\cllogin\\iedeplogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IedepLogin.cs",
+              "DocumentMoniker": "C:\\Users\\Socrates\\Documents\\NetCore IEDEP\\Compon\\cllogin\\IedepLogin.cs",
+              "RelativeDocumentMoniker": "..\\cllogin\\IedepLogin.cs",
+              "ToolTip": "C:\\Users\\Socrates\\Documents\\NetCore IEDEP\\Compon\\cllogin\\IedepLogin.cs",
+              "RelativeToolTip": "..\\cllogin\\IedepLogin.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAcwE8AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T12:27:12.114Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmPrueba.cs",
+              "DocumentMoniker": "C:\\Users\\Socrates\\Documents\\NetCore IEDEP\\Compon\\login\\frmPrueba.cs",
+              "RelativeDocumentMoniker": "frmPrueba.cs",
+              "ToolTip": "C:\\Users\\Socrates\\Documents\\NetCore IEDEP\\Compon\\login\\frmPrueba.cs",
+              "RelativeToolTip": "frmPrueba.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA2wCMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T12:31:23.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmPrueba.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Socrates\\Documents\\NetCore IEDEP\\Compon\\login\\frmPrueba.cs",
+              "RelativeDocumentMoniker": "frmPrueba.cs",
+              "ToolTip": "C:\\Users\\Socrates\\Documents\\NetCore IEDEP\\Compon\\login\\frmPrueba.cs [Dise\u00F1o]",
+              "RelativeToolTip": "frmPrueba.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T12:30:38.04Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IedepLogin.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Socrates\\Documents\\NetCore IEDEP\\Compon\\cllogin\\IedepLogin.cs",
+              "RelativeDocumentMoniker": "..\\cllogin\\IedepLogin.cs",
+              "ToolTip": "C:\\Users\\Socrates\\Documents\\NetCore IEDEP\\Compon\\cllogin\\IedepLogin.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\cllogin\\IedepLogin.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T12:27:23.196Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

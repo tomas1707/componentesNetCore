@@ -1,0 +1,13 @@
+C:\Users\Socrates\Documents\NetCore IEDEP\Compon\cllogin\bin\Debug\net8.0-windows\IedepLogin.deps.json
+C:\Users\Socrates\Documents\NetCore IEDEP\Compon\cllogin\bin\Debug\net8.0-windows\IedepLogin.dll
+C:\Users\Socrates\Documents\NetCore IEDEP\Compon\cllogin\bin\Debug\net8.0-windows\IedepLogin.pdb
+C:\Users\Socrates\Documents\NetCore IEDEP\Compon\cllogin\obj\Debug\net8.0-windows\cllogin.IedepLogin.resources
+C:\Users\Socrates\Documents\NetCore IEDEP\Compon\cllogin\obj\Debug\net8.0-windows\IedepLogin.csproj.GenerateResource.cache
+C:\Users\Socrates\Documents\NetCore IEDEP\Compon\cllogin\obj\Debug\net8.0-windows\IedepLogin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Socrates\Documents\NetCore IEDEP\Compon\cllogin\obj\Debug\net8.0-windows\IedepLogin.AssemblyInfoInputs.cache
+C:\Users\Socrates\Documents\NetCore IEDEP\Compon\cllogin\obj\Debug\net8.0-windows\IedepLogin.AssemblyInfo.cs
+C:\Users\Socrates\Documents\NetCore IEDEP\Compon\cllogin\obj\Debug\net8.0-windows\IedepLogin.csproj.CoreCompileInputs.cache
+C:\Users\Socrates\Documents\NetCore IEDEP\Compon\cllogin\obj\Debug\net8.0-windows\IedepLogin.dll
+C:\Users\Socrates\Documents\NetCore IEDEP\Compon\cllogin\obj\Debug\net8.0-windows\refint\IedepLogin.dll
+C:\Users\Socrates\Documents\NetCore IEDEP\Compon\cllogin\obj\Debug\net8.0-windows\IedepLogin.pdb
+C:\Users\Socrates\Documents\NetCore IEDEP\Compon\cllogin\obj\Debug\net8.0-windows\ref\IedepLogin.dll
